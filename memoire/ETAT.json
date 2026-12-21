@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "projet": "VOL LIBRE V2",
+  "date_constat": "2026-12-21",
+  "phase": "initialisation technique terminée, production en attente",
+  "objectif_immediat": "Établir la correspondance du film visionné avec V1_FILM avant de qualifier les saccades.",
+  "derniere_version_saine": {
+    "alias": "ACCORD_AUDIO",
+    "statut": "dernière réouverture documentée de la V1",
+    "preuve": "Le rapport du 16 décembre et les 1 728 relevés concordent avec le manifeste vérifié. La scène de montage porte une bande active.",
+    "base_corrigee": null,
+    "motif": "La production V2 attend son ouverture explicite. Aucune copie V2 rouverte."
+  },
+  "cadence": {
+    "cible_native": 120,
+    "base_historique": 30,
+    "duree_historique_secondes": 57.6,
+    "images_historiques": 1728,
+    "images_cibles_si_duree_confirmee": 6912,
+    "etat": "1 728 images à 30 i/s attestées pour Accord et V1_FILM. Recontrôler la cadence effective dans la future copie."
+  },
+  "jalons_signales": [
+    "VOL LIBRE",
+    "Reprise",
+    "Continuité",
+    "Aube",
+    "Vertige",
+    "ACCORD_AUDIO"
+  ],
+  "actifs": [
+    "D01",
+    "D02",
+    "D03",
+    "D04",
+    "D05",
+    "D06",
+    "D07",
+    "D08",
+    "D09"
+  ],
+  "termines": [
+    "M001 · 32 fenêtres et 39 contrôles.",
+    "M002 · 8 profils testés, mandat temporaire éprouvé, 9 outils du socle examinés.",
+    "M002 · 39 segments documentés, PTS et audio recoupés, passage commun de SH020 décodé."
+  ],
+  "en_cours": [],
+  "reserves": [
+    "V1_FILM et MASTER concordent aux sept points sondés. Les causes des saccades restent ouvertes.",
+    "Les 43 caméras signalées, les masques visibles, les caches et quatre repères audio demandent un contrôle natif.",
+    "Les phases 06 et 07 restent différées."
+  ],
+  "prochaine_action": "BASE01 · Rechercher COMPARATIF dans l’inventaire privé. Si disponible, identifier les côtés par geste et recaler le mur, les cases et la relance contre V1_FILM. Sinon conserver la réserve de diffusion.",
+  "ensuite": "Dès l’autorisation de production, BASE02 · isoler ACCORD_AUDIO avec sa piste relative, rouvrir la copie, vérifier scène, plage et dépendances, puis mesurer SH090, SH095 et SH100.",
+  "publication": "Ce fichier décrit le projet. La révision faisant foi est celle du dépôt effectivement lu.",
+  "dernier_jalon": "M002",
+  "dependances_bloquees": [
+    {
+      "alias": "COMPARATIF",
+      "effet": "Identification certaine de la version vue et diagnostic de la présentation côte à côte."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+# Tout nouveau chemin est privé par défaut.
+*
+!/.gitignore
+!/README.md
+!/AGENTS.md
+!/memoire/
+!/memoire/ETAT.json
+!/memoire/DECISIONS.md
+!/memoire/ACQUIS.md
+!/memoire/JOURNAL.md
+!/memoire/PLANS.md
+!/memoire/CONTROLES.md
+!/outils/
+!/outils/CATALOGUE.md
+!/outils/verifier.py
+!/outils/test_blender.py
